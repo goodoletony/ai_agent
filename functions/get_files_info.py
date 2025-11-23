@@ -8,9 +8,9 @@ def get_files_info(working_directory, directory="."):
     default_name = "current"
 
     if os.path.commonpath([working_directory, full_path]) != working_directory:
-        return print(f"Result for '{directory}'"f'directory:\n    Error: Cannot list "{directory}" as it is outside the permitted working directory')
+        return f"Result for '{directory}'"f'directory:\n    Error: Cannot list "{directory}" as it is outside the permitted working directory'
     elif not os.path.isdir(full_path):
-        return print(f"Error: {directory} is not a directory")
+        return f"Error: {directory} is not a directory"
     else:
         print(f"Result for {default_name if directory == '.' else f"'{directory}'"} directory:")
         for content in dir_contents:
